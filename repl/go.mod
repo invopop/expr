@@ -1,6 +1,6 @@
 module github.com/expr-lang/expr/repl
 
-go 1.20
+go 1.25.0
 
 require (
 	github.com/bettercap/readline v0.0.0-20210228151553-655e48bcb7bf
@@ -18,7 +18,7 @@ require (
 	github.com/rivo/uniseg v0.4.4 // indirect
 	golang.org/x/sys v0.11.0 // indirect
 	golang.org/x/term v0.11.0 // indirect
-	golang.org/x/text v0.12.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
 
 replace github.com/expr-lang/expr => ../
